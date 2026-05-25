@@ -1,0 +1,17 @@
+**** PARA RODAR O AGENTE VOCÊ DEVE USAR SUA PROPRIA CHAVE DE API DA GROQ, SIGA AS INSTRUÇOES
+1. NA RAIZ DO PROJETO CRIE UM ARQUIVO COM O NOME '  .ENV  '
+2. NO ARQUIVO '  .ENV  ' ENSIRA SUA CHAVE NO SEGUINTE FORMATO: GROQ_API_KEY=gsk_sua_chave_aqui_sem_aspas ****
+
+Olá, meu nome é João Paulo Frazão e, para criar o agente, tive alguns desafios. 
+De primeira, pensei que seria difícil e pedi ajuda para o Gemini, porém percebi que, 
+seguindo o roteiro, seria mais intuitivo. Nisso, copiei o código e fui para o próximo passo.
+Tive que criar uma chave de API e decidi criar uma da Groq sem nenhum critério. Meu primeiro desafio foi na escolha do tema. 
+Como gosto de assistir séries e filmes, decidi que criaria um agente para ajudar a decidir seu próximo título.
+Após isso, tive que criar as diretrizes do agente. De primeira, ocorreu tudo tranquilo: especifiquei quem ele era, 
+como agiria, o que poderia fazer e o que não poderia. Depois disso, coloquei minha chave e tudo deu certo.
+Porém, nos testes que eu realizava, percebi que minha chave, por ser de 50B da Groq, fazia com que meus testes grátis acabassem rápido. 
+Então, decidi trocar para uma mais leve, uma 8B. Porém, foi aí que, ao realizar novos testes, 
+percebi que essa nova API alucinava muito por ser um modelo com menos informação e ela tentava compensar sendo prestativa.
+Desse modo, tive que alterar sua diretriz para deixar evidente o que o agente é proibido de fazer. 
+Dessa maneira, creio que consegui criar um agente com menor probabilidade de alucinações,
+gostei bastante da atividade proposta, pois me senti muito bem criando algo tão legal.
